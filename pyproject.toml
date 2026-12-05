@@ -4,7 +4,7 @@ version = "0.10.1"
 description = "SENSO - Sen & So와 함께 찾는 나만의 커피·차 한 잔"
 requires-python = ">=3.12"
 dependencies = [
-    "flet==1.1.2",
+    "flet==1.1.4",
     "pillow>=13.0",
     "tzdata>=2025.2",
 ]
